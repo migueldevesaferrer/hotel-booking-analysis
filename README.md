@@ -1,6 +1,8 @@
-# Hotel Booking Analysis Project
+# Hotel Booking EDA — Análisis exploratorio de reservas
 
 Este proyecto proporciona una plantilla reproducible y modularizada para llevar a cabo un Análisis Exploratorio de Datos (EDA) completo, limpieza exhaustiva y construcción de variables (*Feature Engineering*) sobre un conjunto de datos de reservas hoteleras.
+
+> **Proyecto relacionado y alcance.** Este fue el proyecto inicial, centrado en el análisis exploratorio (EDA), la limpieza y la construcción de variables. Utiliza la misma fuente, *Hotel Booking Demand*, que [hotel-booking-cancellation](https://github.com/migueldevesaferrer/hotel-booking-cancellation), pero en una variante de archivo de 36 columnas que añade cuatro columnas sintéticas (`name`, `email`, `phone-number` y `credit_card`), eliminadas durante la limpieza. El repositorio enlazado es la fase predictiva posterior, con Machine Learning, control de *data leakage*, validación temporal e interpretabilidad SHAP.
 
 ### 1) Objetivo
 El objetivo principal es identificar los patrones de comportamiento de los huéspedes en hoteles urbanos y de tipo resort, aislando los factores que mayor impacto tienen sobre las cancelaciones de reservas y la variabilidad de precios (ADR).
